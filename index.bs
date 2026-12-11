@@ -68,6 +68,18 @@ NDE has observed implementations querying all sources by default. This makes use
 Allowing customers to make [their own selection](https://termennetwerk.netwerkdigitaalerfgoed.nl/en/sources), 
 and being able to adapt it later as need arises, improves the adoption speed of the Network of Terms.
 
+### Select sources per field ### {#select-sources-per-field}
+
+> [=Configurators=] *SHOULD* be able to select [=terminology sources=] per metadata field and, for sources that support
+> [genre filtering](https://docs.nde.nl/services/network-of-terms/graphql/#filter-by-subject), the genre(s) per field.
+> Searches from a field *SHOULD* then be executed only in the sources selected for that field, filtered by the genre(s) selected for it.
+
+Many fields only accept terms of one kind, and many sources cover several.
+For example, a configurator may select the Art & Architecture Thesaurus and the Cultuurhistorische Thesaurus
+with the genre ‘Materialen’ for a material field, and Wikidata with the genre ‘Personen’ for a maker field.
+[=Collection managers=] editing the material field then don’t see person names in the search results,
+and can’t link a person to the material field by mistake.
+
 ### New sources immediately available ### {#new-sources}
 
 > When new [=terminology sources=] are added to the Network of Terms, they *MUST* become available to [=configurators=] for selection.
