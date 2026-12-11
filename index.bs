@@ -22,6 +22,10 @@ However, feedback from users of these systems, as well as questions from vendors
 The requirements below provide such guidance, specifying in more detail the steps needed for performant 
 and user-friendly implementations of the Network of Terms. The goal is to help both users and vendors.
 
+Heritage institutions can use these requirements during procurement as a checklist
+to evaluate [=collection management systems=]. Institutions and user groups can also use them
+to encourage their current [=vendor=] to offer the functionality described here.
+
 Definitions {#definitions}
 ===========
 
