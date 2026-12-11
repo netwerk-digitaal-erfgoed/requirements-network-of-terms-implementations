@@ -71,8 +71,8 @@ and being able to adapt it later as need arises, improves the adoption speed of 
 ### Select sources per field ### {#select-sources-per-field}
 
 > [=Configurators=] *SHOULD* be able to select [=terminology sources=] per metadata field and, for sources that support
-> [genre filtering](https://docs.nde.nl/services/network-of-terms/graphql/#filter-by-subject), the genres per field.
-> Searches from a field *SHOULD* then be executed only in the sources selected for that field, filtered by the genres selected for it.
+> [genre filtering](https://docs.nde.nl/services/network-of-terms/graphql/#filter-by-subject), the genre(s) per field.
+> Searches from a field *SHOULD* then be executed only in the sources selected for that field, filtered by the genre(s) selected for it.
 
 Many fields only accept terms of one kind, and many sources cover several.
 For example, a configurator may select the Art & Architecture Thesaurus and the Cultuurhistorische Thesaurus
